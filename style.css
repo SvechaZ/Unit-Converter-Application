@@ -1,0 +1,186 @@
+*{
+  
+  box-sizing: border-box;
+  
+}
+
+
+body{
+  margin: 10px;
+  background-color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#home {
+  margin: -1px -1px 0 -1px;
+  padding-bottom: 1cm;
+  overflow: hidden;
+  padding: 20px;
+  background-color: #52357B;
+
+}
+
+header{
+  font-size: 30px;
+  color: #d8bfd8;       
+  float: left;
+  padding-left: 2cm;
+  
+}
+/* nav */
+
+.topdiv{
+  display: flex;
+  gap: 10px;
+}
+
+nav {
+  float: right;
+  padding-right: 1cm;
+  
+}
+.topmenu {
+  color: lightgray;
+  background-color:  #6a5acd;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 1mm;
+  font-size: 20px;
+  border: none;
+}
+
+.topmenu:hover{
+  color: white;
+  font-weight: bold;
+  background-color: purple;
+  
+}
+
+.b{
+  display: grid;
+  place-items: center;
+  margin: 30px 0;
+}
+/* unit */
+#tmp,#wgt,#dst{
+  display: flex;
+  flex-wrap: wrap;
+  align-content: space-between;
+  gap: 20px;
+  background-color: white;
+  width: 600px;
+  min-height: 400px;
+  margin: 25px 0;
+  margin-left: 50px;
+  border-top: 20px solid;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.temperature #tmp{
+ border-top-color: green;
+}
+
+.weight #wgt {
+ border-top-color: coral;
+}
+
+
+.distance #dst {
+  border-top-color: cyan;
+}
+
+figure{
+  float: left;
+  width: 200px;
+ 
+}
+
+figcaption {
+  color: black;
+  font-size: 17px;
+  
+  
+}
+
+img {
+  width: 200px;
+  
+}
+
+article{
+  flex: 1;
+}
+
+legend{
+  font-size: 30px;
+  font-weight: bold;
+}
+
+input{
+  width: 90%;
+  padding: 5px;
+  
+}
+
+/* button */
+
+article button{
+  font-size: 20px;
+  border-radius: 40px;
+  background-color: lightgreen;
+  padding: 8px 15px;
+}
+
+
+button:hover{
+  cursor: pointer;
+  background-color: #5459AC;
+  color: white;
+  font-weight: 400;
+}
+
+aside{
+  margin: 0;
+  box-sizing: border-box;
+  width: 100%;
+  font-size: 14px;
+  background-color: #f5f5f5;
+  padding: 6px 10px;
+  border-left: 4px solid #ccc;
+  line-height: 1.4;
+  
+}
+
+aside .tem {
+  font-weight: bold;
+}
+
+aside .kg{
+  font-weight: bold;
+}
+aside .dis{
+  font-weight: bold;
+}
+
+.iconbutton{
+  position: fixed;
+  bottom: 40px;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  background-color: cyan;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer{
+  background-color: lightpink;
+  margin-top: 20px;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <title>Unit Conversions</title>
+</head>
+
+<body>
+    <!--------------------- nav ---------------------->
+    <section id="home">
+        <header>Unit Conversions</header>
+
+        <nav>
+            <div class="topdiv">
+                <a href="#temperature"><button class="topmenu">Temperature</button></a>
+                <a href="#weight"><button class="topmenu">Weight</button></a>
+                <a href="#distance"><button class="topmenu">Distance</button></a>
+            </div>
+        </nav>
+    </section>
+
+    <!---------------------- create temperature ----------------->
+
+    <div id="all-section">
+        <section id="temperature" class="b temperature">
+            <div id="tmp">
+                <figure>
+                    <img src="./img/termo.png" width="200px">
+                    <figcaption>Celsius to Fahrenheit Conversion</figcaption>
+                </figure>
+
+                <article>
+                    <fieldset>
+                        <legend>Temperature</legend>
+                        <!-- Celsuis -->
+                        <label for="">Celsius</label><br>
+                        <input type="number" id="celsius"><br><br>
+
+                        <button onclick="temperature()">Convert</button><br><br>
+
+                        <!-- Fahrenheit -->
+                        <label>Fahrenheit</label><br>
+                        <input type="number" id="fahrenheit">
+
+
+                    </fieldset>
+                </article>
+                <!-- Formula Celsuis to fahrenheit -->
+                <aside>
+                    To convert celsius to fahrenheit yourself, use this formula repalceing the <span class="tem">'C'</span>  with your temperature
+                    in celsius
+                    <span class="tem">(C × 9/5) + 32</span>
+
+                </aside>
+            </div>
+        </section>
+
+        <!-------------------Create Weight-------------------->
+        <section id="weight" class="b weight">
+            <div id="wgt">
+                <figure>
+                    <img src="./img/weight.png" width="200px">
+                    <figcaption>Kilograms to Pounds Conversion</figcaption>
+                </figure>
+
+                <article>
+                    <fieldset>
+                        <legend>Weight</legend>
+                        <!-- kilograms -->
+                        <label for="">Kilograms</label><br>
+                        <input type="number" id="kilo"><br><br>
+
+                        <button onclick="weight()">Convert</button><br><br>
+
+                        <!-- Pounds -->
+                        <label for="">Pounds</label><br>
+                        <input type="number" id="pounds">
+
+
+                    </fieldset>
+                </article>
+                <!-- Formula kilograms to Pounds -->
+                <aside>
+                    To convert celsius to fahrenheit yourself, use this formula repalceing the <span class="kg">'kg'</span> with your weight in
+                    kilograms:
+                    <span class="kg">kg x 2.205</span>
+
+                </aside>
+            </div>
+
+        </section>
+        <!-------------------Create Kilometers-------------------->
+        <section id="distance" class="b distance">
+            <div id="dst">
+                <figure>
+                    <img src="./img/speedo.png" width="200px">
+                    <figcaption>Kilometer to Mile Conversion</figcaption>
+                </figure>
+
+                <article>
+                    <fieldset>
+                        <legend>Distance</legend>
+                        <!-- Kilometers -->
+                        <label for="">Kilometers</label><br>
+                        <input type="number" id="km"><br><br>
+
+                        <button onclick="distance()">Convert</button><br><br>
+
+                        <!-- Miles -->
+                        <label for="">Miles</label><br>
+                        <input type="number" id="miles">
+
+
+                    </fieldset>
+                </article>
+                <!-- Formula kilograms to Pounds -->
+                <aside>
+                    To convert celsius to fahrenheit yourself, use this formula repalceing the <span class="dis">'km'</span> with your distance
+                    in kilometers:
+                    <span class="dis">km ÷ 1.609</span> 
+
+                </aside>
+            </div>
+
+        </section>
+    </div>
+
+    <!-- Home Button -->
+     <div id="go-home" class="iconbutton">
+        <a href="#home">
+            <i class="far fa-home" style="color: #000000;"></i>
+        </a>
+     </div>
+
+     <footer>
+        Learn more about HTML/CSS/JS as a part of INT250 CSS Framework
+     </footer>
+
+     <script src="./script.js"></script>
+</body>
+
+</html>
